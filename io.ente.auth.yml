@@ -111,8 +111,8 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/ente-io/ente/releases/download/auth-v4.4.25/ente-auth-v4.4.25-x86_64.deb
-        sha256: 00ff315f040ee69dd1100d74ecf4ddf0fabd246c796d17c6170dc84172ca38af
+        url: https://github.com/ente-io/ente/releases/download/auth-v4.4.27/ente-auth-v4.4.27-x86_64.deb
+        sha256: 252800cc91404de982a00b6174a8f79da3380754c7aba482544329f4d90edde2
         dest-filename: ente-auth.deb
         x-checker-data:
           type: json
